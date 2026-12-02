@@ -6210,9 +6210,9 @@
     "Instabridge": 0.01
   },
   "2026-11": {
-    "Chrome": 69.63,
+    "Chrome": 69.6,
     "Safari": 16.24,
-    "Edge": 5.0,
+    "Edge": 5.02,
     "Firefox": 2.48,
     "Samsung Internet": 2.01,
     "Opera": 1.8,
@@ -6235,5 +6235,29 @@
     "Instabridge": 0.01,
     "Pale Moon": 0.01
   },
-  "2026-12": {}
+  "2026-12": {
+    "Chrome": 69.33,
+    "Safari": 16.31,
+    "Edge": 5.68,
+    "Firefox": 2.38,
+    "Samsung Internet": 1.97,
+    "Opera": 1.63,
+    "Mozilla": 0.62,
+    "UC Browser": 0.55,
+    "Brave": 0.38,
+    "Yandex Browser": 0.33,
+    "Android": 0.2,
+    "QQ Browser": 0.15,
+    "Coc Coc": 0.14,
+    "360 Safe Browser": 0.13,
+    "Whale Browser": 0.05,
+    "Other": 0.04,
+    "Unknown": 0.03,
+    "Sogou Explorer": 0.02,
+    "Edge Legacy": 0.01,
+    "KaiOS": 0.01,
+    "Sony PS4": 0.01,
+    "Instabridge": 0.01,
+    "Pale Moon": 0.01
+  }
 }
