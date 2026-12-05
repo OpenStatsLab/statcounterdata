@@ -1537,10 +1537,10 @@
     "Chrome OS": 1.79
   },
   "2026-12": {
-    "Windows": 74.35,
-    "OS X": 10.54,
-    "Linux": 7.64,
-    "macOS": 5.36,
-    "Chrome OS": 2.12
+    "Windows": 74.1,
+    "OS X": 10.93,
+    "Linux": 7.48,
+    "macOS": 5.32,
+    "Chrome OS": 2.16
   }
 }
