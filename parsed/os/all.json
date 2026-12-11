@@ -3470,13 +3470,13 @@
     "KaiOS": 0.01
   },
   "2026-12": {
-    "Android": 45.35,
-    "Windows": 26.93,
-    "iOS": 18.01,
-    "OS X": 4.11,
-    "Linux": 3.0,
+    "Android": 45.17,
+    "Windows": 27.15,
+    "iOS": 17.92,
+    "OS X": 4.1,
+    "Linux": 3.06,
     "macOS": 1.87,
-    "Chrome OS": 0.69,
+    "Chrome OS": 0.7,
     "Xbox": 0.02,
     "Playstation": 0.01,
     "KaiOS": 0.01
