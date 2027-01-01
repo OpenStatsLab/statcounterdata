@@ -6236,16 +6236,16 @@
     "Pale Moon": 0.01
   },
   "2026-12": {
-    "Chrome": 70.59,
-    "Safari": 15.54,
-    "Edge": 5.2,
+    "Chrome": 70.65,
+    "Safari": 15.5,
+    "Edge": 5.19,
     "Firefox": 2.13,
-    "Samsung Internet": 1.99,
+    "Samsung Internet": 1.98,
     "Opera": 1.73,
-    "Mozilla": 0.84,
+    "Mozilla": 0.85,
     "UC Browser": 0.54,
     "Brave": 0.37,
-    "Yandex Browser": 0.28,
+    "Yandex Browser": 0.27,
     "Android": 0.22,
     "QQ Browser": 0.15,
     "360 Safe Browser": 0.14,
@@ -6258,5 +6258,6 @@
     "Sony PS4": 0.01,
     "Instabridge": 0.01,
     "Pale Moon": 0.01
-  }
+  },
+  "2027-01": {}
 }
